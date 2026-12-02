@@ -1,0 +1,8 @@
+# Maintainer Python tooling runs on the repository-pinned Python 3.15 runtime.
+baseline = "ty-baseline.json"
+
+[environment]
+python-version = "3.15"
+
+[src]
+include = ["scripts", "tests"]

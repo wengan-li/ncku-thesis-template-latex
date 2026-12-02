@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python_executable=${PYTHON315:-}
+if [[ -z "$python_executable" ]]; then
+  python_executable=$(command -v python3.15 || true)
+fi
+if [[ -z "$python_executable" ]] && command -v uv >/dev/null 2>&1; then
+  python_executable=$(uv python find --no-project --no-python-downloads 3.15 2>/dev/null || true)
+fi
+if [[ -z "$python_executable" ]]; then
+  echo "Python 3.15 is required. Install or select it before running repository Python tooling." >&2
+  exit 1
+fi
+"$python_executable" -I -c 'import sys; raise SystemExit(0 if sys.version_info[:2] == (3, 15) else 1)'
+exec "$python_executable" "$@"

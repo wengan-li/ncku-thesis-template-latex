@@ -42,7 +42,14 @@ jobs:
           os: alpine
           scheme: full
           run: |
-            apk add --no-cache git poppler-utils unzip zip
+            apk add --no-cache git poppler-utils unzip wget zip
+            wget -qO /tmp/uv.tar.gz "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-musl.tar.gz"
+            echo "0161ae6528adaf5e9d4520bdbe8d55f88de35a3ee6e1ec2db6da9b0358e859f1  /tmp/uv.tar.gz" | sha256sum -c -
+            tar -xzf /tmp/uv.tar.gz -C /tmp
+            install /tmp/uv-x86_64-unknown-linux-musl/uv /usr/local/bin/uv
+            uv python install 3.15
+            ln -sf "$(uv python find 3.15)" /usr/local/bin/python3.15
+            python3.15 -I -c 'import sys; assert sys.version_info[:2] == (3, 15)'
             # Pin just: the [parallel] gate attribute needs >= 1.42 and the
             # Alpine stable repository can lag behind that.
             wget -qO /tmp/just.tar.gz "https://github.com/casey/just/releases/download/1.57.0/just-1.57.0-x86_64-unknown-linux-musl.tar.gz"

@@ -2,6 +2,7 @@
 # Run `just` to list available recipes.
 
 set shell := ["bash", "-eu", "-o", "pipefail", "-c"]
+export PATH := justfile_directory() + "/scripts/python-3.15-bin:" + env_var("PATH")
 
 source_dir := "thesis"
 build_dir := "build"
@@ -13,6 +14,11 @@ log := build_dir / "thesis.log"
 # List available recipes.
 default:
     @just --list
+
+# Type-check maintainer Python and fail only on diagnostics beyond the reviewed baseline.
+typecheck-python:
+    @command -v uvx >/dev/null 2>&1 || (echo "Missing uvx. Install uv with Homebrew before running this opt-in pilot." >&2; exit 1)
+    uvx --from ty==1.0.0 ty check --no-progress
 
 # Build the canonical thesis project.
 build: thesis

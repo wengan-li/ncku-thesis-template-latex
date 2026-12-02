@@ -27,6 +27,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Set up Python 3.15
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.15'
+
       - name: Resolve and validate version
         id: version
         shell: bash
@@ -136,6 +141,11 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
+
+      - name: Set up Python 3.15
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.15'
 
       - name: Download verified workflow artifact
         uses: actions/download-artifact@v8
