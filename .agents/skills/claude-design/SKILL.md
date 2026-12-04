@@ -39,7 +39,7 @@ These compose: use `popular-web-designs` for the visual vocabulary, `claude-desi
 
 ## Hosted Product Export / Git Sync Research
 
-When the user asks about exporting or syncing the actual hosted Claude Design product into Git, read `references/hosted-design-git-export-and-sync.md` and recheck current official documentation. Keep source exports, design-system refresh, project file bridges, raw history and editable app-state restoration separate. This portable CLI/API skill is not itself a hosted-product capability specification.
+When the user asks about exporting or syncing the actual hosted Claude Design product into Git, read [hosted design Git export and sync](references/hosted-design-git-export-and-sync.md) and recheck current official documentation. Keep source exports, design-system refresh, project file bridges, raw history and editable app-state restoration separate. This portable CLI/API skill is not itself a hosted-product capability specification.
 
 ## Runtime Mode
 
@@ -331,7 +331,7 @@ For 1920×1080 slide decks, text should generally be 24px or larger.
 
 ## Portable HTML Implementation Choice
 
-Use plain HTML/CSS/JS by default. Load `references/visual-craft-and-portable-html.md` before introducing React/CDN dependencies or when the artifact needs deeper typography, color, composition, or motion guidance. In an existing repository, use its actual stack and components rather than a standalone runtime.
+Use plain HTML/CSS/JS by default. Load [visual craft and portable HTML](references/visual-craft-and-portable-html.md) before introducing React/CDN dependencies or when the artifact needs deeper typography, color, composition, or motion guidance. In an existing repository, use its actual stack and components rather than a standalone runtime.
 
 ## Deck Rules
 
@@ -358,7 +358,7 @@ When converting an existing long report, preserve that report and create a separ
 
 ### Source-grounded specification decks
 
-When a deck turns supplied documents plus external research into a first-draft product or business specification, follow `references/source-grounded-specification-decks.md`. Preserve the source's included/deferred boundary, separate proposed rules from cited market patterns, surface owner decisions explicitly, and validate slide interaction, clipping and print mode—not only the first screenshot.
+When a deck turns supplied documents plus external research into a first-draft product or business specification, follow [source-grounded specification decks](references/source-grounded-specification-decks.md). Preserve the source's included/deferred boundary, separate proposed rules from cited market patterns, surface owner decisions explicitly, and validate slide interaction, clipping and print mode—not only the first screenshot.
 
 ## Prototype Rules
 
@@ -380,7 +380,7 @@ If the prototype is meant to model a product flow, design the flow, not just the
 
 ## Variations, Tweaks, and Visual Self-Audit
 
-When the task needs divergent options, in-page tweak controls, or an explicit anti-slop review, follow `references/design-variants-and-slop-audit.md`. Keep the strong-fit direction primary, make variants structurally meaningful rather than color swaps, consolidate after selection, and hide optional controls from the final composition.
+When the task needs divergent options, in-page tweak controls, or an explicit anti-slop review, follow [design variants and slop audit](references/design-variants-and-slop-audit.md). Keep the strong-fit direction primary, make variants structurally meaningful rather than color swaps, consolidate after selection, and hide optional controls from the final composition.
 
 For a terse screenshot-based revision in an established artifact thread, treat the depicted region as the concrete edit boundary when the intended target is unambiguous. Modify the canonical source or generator first, remove dependent markup, CSS, JavaScript and listeners together, regenerate every delivered artifact and preview, then verify the targeted selectors/text are absent while retained rows, images and evidence counts remain unchanged. Ask only when the screenshot could reasonably select materially different regions.
 
@@ -414,11 +414,11 @@ When copy is necessary but not final, mark it as draft or placeholder.
 
 ## Anti-Slop Gate
 
-Avoid generic gradients, unearned glass, equal-weight feature grids, decorative icon toppers, fake metrics, vague labels, and centered compositions that ignore the chosen surface. Run the diagnostic in `references/design-variants-and-slop-audit.md` before polishing: diagnose first, repair in the correct register, then re-score. Do not declare done while the composition still mismatches the surface.
+Avoid generic gradients, unearned glass, equal-weight feature grids, decorative icon toppers, fake metrics, vague labels, and centered compositions that ignore the chosen surface. Run the diagnostic in [design variants and slop audit](references/design-variants-and-slop-audit.md) before polishing: diagnose first, repair in the correct register, then re-score. Do not declare done while the composition still mismatches the surface.
 
 ## Visual Craft
 
-Use the existing type and color system when present. Otherwise choose typography, palette, rhythm, density and motion deliberately for the artifact and surface; load `references/visual-craft-and-portable-html.md` for the deeper decision rules. Establish hierarchy with scale, weight, spacing and alignment before adding boxes, icons or effects, and use motion only to clarify state and continuity.
+Use the existing type and color system when present. Otherwise choose typography, palette, rhythm, density and motion deliberately for the artifact and surface; load [visual craft and portable HTML](references/visual-craft-and-portable-html.md) for the deeper decision rules. Establish hierarchy with scale, weight, spacing and alignment before adding boxes, icons or effects, and use motion only to clarify state and continuity.
 
 ## Images and Icons
 
