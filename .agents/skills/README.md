@@ -1,5 +1,7 @@
 # Repository-local skills
 
+- claude-design — [Skill](claude-design/SKILL.md). Design one-off HTML artifacts such as landing pages, decks, and prototypes.
+
 For every repository task, read [IDSD](idsd-workflow/SKILL.md) and then
 [repository maintenance](repo-maintenance/SKILL.md) before implementation.
 Load each additional owner when its task applies:
